@@ -1,0 +1,4 @@
+/modules/outputs/
+/modules/mlruns/
+/data/
+/checkpoints/

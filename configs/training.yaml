@@ -1,0 +1,30 @@
+defaults:
+  - _self_
+  - model
+  - data
+
+epoch_num: 40
+
+save_path: "checkpoints"
+load_path: "checkpoints/checkpoint29.pt"
+
+loss_fn:
+  _target_: torch.nn.BCEWithLogitsLoss
+
+scheduler_gen:
+  null
+
+scheduler_dis:
+  null
+
+optimizer_gen:
+  _target_: torch.optim.Adam
+  lr: 0.00005
+  betas: [ 0.5, 0.999 ]
+
+optimizer_dis:
+  _target_: torch.optim.Adam
+  lr: 0.00007
+  betas: [ 0.5, 0.999 ]
+
+device: "cuda:0"
